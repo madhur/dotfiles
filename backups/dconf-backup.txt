@@ -341,12 +341,12 @@ location-mode='path-bar'
 show-hidden=true
 show-size-column=true
 show-type-column=true
-sidebar-width=204
+sidebar-width=232
 sort-column='modified'
 sort-directories-first=false
-sort-order='ascending'
+sort-order='descending'
 type-format='category'
-window-position=(0, 30)
+window-position=(1, 31)
 window-size=(1600, 1726)
 
 [org/guake/general]
