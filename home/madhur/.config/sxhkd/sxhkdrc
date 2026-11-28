@@ -25,8 +25,8 @@ super + d
 super + b
     rofi -show bt -modi "bt:/home/madhur/Desktop/python/bluetooth/bt_toggle.sh"
 
-#super  + s
-#    eww open bindkeys --toggle
+super + s
+    timeout 3 /home/madhur/scripts/anchor_notes_sync.sh; eww update NOTES="$(cat /home/madhur/.config/eww/notes.txt)"; eww open notes --toggle
 
 super + shift + s
     eww open bindkeys_nvim --toggle 

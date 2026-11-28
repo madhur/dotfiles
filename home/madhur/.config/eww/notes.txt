@@ -1,0 +1,38 @@
+LEARNING FROM OTHER DIRECTORS:
+ - Creating gantt chart of deliverables across people
+ - Sending heads up to dependent people 
+ - Sending congratulatory message after small wins
+ - Engage senior people such as program people
+ - Building repo with customer , such as Ashish - Very important
+ - Highlighting risks in advance
+ - You should behave like already you are in next position which you are aiming for.
+
+MISTAKES
+I realized I have not been able to scale. Things I should focus on:
+ - Because of my habit of going into too much of details and being uncomfortable with ambiguity. Being able to absorb stress and anxiety that comes with it.
+ - Not being able to mange up and provide status updates and risks.
+ - Understand the role such as EO. Going into such technical depth is not the role of EO.
+ - Instead of going into tech, you have to understand flow such as RDFI, ODFI, which you dont understand clearly right now.
+ - Your anxiety has been forcing you deep into tech, but away from design.
+ - You should not compare with yourself to other peers. You have not done till now. You have choosen your own path from Amex, Onedirect, Games24x7. You should be learning from your peers.
+ - I will not feel achievements, because I have a tendency to compare every milestone with technical achievements. I have to change that. I will never get satisfaction regarding this comparison.a
+
+YOUR BLIND SPOTS
+ - That you are underpaid. You might not be working in consumer tech, but you are definitely not underpaid.
+ - That people in Zeta are bad compared to Games24x7. Yes, there might be little bit of difference. But that doesn't gives you excuse to be unmotivated and not reach your goals.
+ - Moving to redis like tech stack will solve your problems.
+ - Not using Program manager enough for delegation and tracking of tasks
+ - I have to communicate more frequently with Bhavin. Current frequency is not enough.
+ - Zeta is not my last company. I have a bright future ahead.
+ - The tendency for everything to be perfect - causes stress / anxiety. For example, we have to launch everything on Dec 15, not just transactions in Vault.
+
+GOALS
+ - Your goal should be not to pay home loan. Thats a very small goal and makes your small.
+ - Your goal should be to become better than before and reach company goals.
+
+
+ACTION ITEMS
+ - I have to think what is causing my stress and come up with action items daily.
+   - Especially non tech, such as sending someone communication
+   - Checking for status
+   - Highlighting risks if any
