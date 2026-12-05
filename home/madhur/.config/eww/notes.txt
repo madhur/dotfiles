@@ -6,6 +6,8 @@ LEARNING FROM OTHER DIRECTORS:
  - Building repo with customer , such as Ashish - Very important
  - Highlighting risks in advance
  - You should behave like already you are in next position which you are aiming for.
+ - You should be proud of your 21 yrs career. You have achieved a lot to reach here.
+ - There are others who are struggling at your level and will not ever reach your level.
 
 MISTAKES
 I realized I have not been able to scale. Things I should focus on:
@@ -18,6 +20,7 @@ I realized I have not been able to scale. Things I should focus on:
  - I will not feel achievements, because I have a tendency to compare every milestone with technical achievements. I have to change that. I will never get satisfaction regarding this comparison.a
 
 YOUR BLIND SPOTS
+ - You have to now behave like Sr. Director/ VP to become one. You will now not get promotions bases the time in your current role.
  - That you are underpaid. You might not be working in consumer tech, but you are definitely not underpaid.
  - That people in Zeta are bad compared to Games24x7. Yes, there might be little bit of difference. But that doesn't gives you excuse to be unmotivated and not reach your goals.
  - Moving to redis like tech stack will solve your problems.
