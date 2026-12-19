@@ -20,5 +20,5 @@ kf5-5-104-qt-5-15-8-core22  5.104                           9      latest/stable
 mesa-2404                   25.2.8-snap288                  1839   latest/stable  canonical**     -
 mesa-2604                   26.0.3-snap278                  123    latest/stable  canonical**     -
 sdlpop                      1.23                            715    latest/stable  snapcrafters*   -
-snapcraft                   9.2.2                           19607  latest/stable  canonical**     classic
+snapcraft                   9.3.0                           19676  latest/stable  canonical**     classic
 snapd                       2.78                            28332  latest/stable  canonical**     snapd
